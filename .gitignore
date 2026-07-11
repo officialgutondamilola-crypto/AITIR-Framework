@@ -8,3 +8,5 @@ desktop.ini
 *.bak
 ~$*
 
+config.bat
+node_modules
